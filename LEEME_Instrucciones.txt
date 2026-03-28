@@ -1,0 +1,16 @@
+​⚡ MANUAL DE USUARIO - SPEED BOOSTER V7.0 ⚡
+​¡Gracias por adquirir Speed Booster, la herramienta definitiva para optimizar tu Android!
+​PASOS PARA UNA OPTIMIZACIÓN EXITOSA:
+​Preparar el celular:
+​Ve a Ajustes > Acerca del teléfono.
+​Presiona 7 veces seguidas donde dice "Número de compilación" hasta que diga "Ya eres desarrollador".
+​Regresa a Ajustes > Sistema > Opciones de desarrollador.
+​Activa la opción Depuración USB.
+​Conexión:
+​Conecta tu celular a la PC con un cable USB de buena calidad.
+​Si aparece un mensaje en el celular preguntando "¿Permitir depuración USB?", marca la casilla "Permitir siempre" y dale a Aceptar.
+​Ejecutar el programa:
+​Abre el archivo SpeedBooster_v7
+​Haz clic en "1. DETECTAR CELULAR".
+​Una vez detectado, elige la optimización que desees (se recomienda Ultra Super-Boost para juegos).
+​IMPORTANTE: No cierres la ventana negra mientras el proceso esté en curso.
